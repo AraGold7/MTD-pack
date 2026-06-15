@@ -1,0 +1,7 @@
+{
+    "pack": {
+        "description": "a minecraft in game timer and death tracker as a datapack",
+        "pack_format": 101.1,
+        "supported_formats": [101.1,107.1]
+    }
+}
