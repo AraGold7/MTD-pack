@@ -1,6 +1,11 @@
 ### Sets up scoreboards 
 # Scoreboard to track death of players
     scoreboard objectives add death_tracker deathCount "Deaths" 
+
+# PvP-stats 
+    scoreboard objectives add kills playerKillCount "PvP-kills"
+    scoreboard objectives add pvpdeath killed_by:player "PvP-deaths"
+
 # Scoreboards to clock
     scoreboard objectives add ticker_clock dummy "Ticks" 
     scoreboard objectives add sec_clock dummy "Sec"

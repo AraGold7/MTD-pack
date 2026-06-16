@@ -13,3 +13,5 @@
     execute as @a if score @s min_clock matches 60.. run scoreboard players add @s hour_clock 1
     execute as @a if score @s min_clock matches 60.. run scoreboard players reset @s min_clock 
 
+
+### Timed Worldborder changer
